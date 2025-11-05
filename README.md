@@ -3,9 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=darshan-dave-2912&label=Profile%20views&color=0e75b6&style=flat" alt="darshan-dave-2912" /> </p>
 
-- 🌱 I’m currently learning **Flutter, .NETcore MVC Developments**
+- 🌱 I’m currently learning ** ASP.NETcore MVC, ADO.NET, EFcore Developments**
 
-- 💬 Ask me about **C language, java, Dart, Flutter  Development**
+- 💬 Ask me about **C language, java, Dart, Flutter, ASP.NETcore MVC  Development**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
